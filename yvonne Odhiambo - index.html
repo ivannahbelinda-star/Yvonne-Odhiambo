@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Yvonne Akinyi Odhiambo — Senior Internal Auditor</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --navy:     #0B1628;
+    --navy-mid: #132038;
+    --navy-soft:#1C2E4A;
+    --gold:     #C9A84C;
+    --gold-lt:  #E8C97A;
+    --gold-dim: #8A6A28;
+    --ivory:    #F5F0E8;
+    --ivory-dim:#C8BFB0;
+    --white:    #FFFFFF;
+    --accent:   #3A7CA5;
+    --success:  #2D9E6B;
+    --text:     #E8E2D9;
+    --text-dim: #9A9080;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--text);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 0; opacity: .4;
+  }
+
+  #progress {
+    position: fixed; top: 0; left: 0; height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-lt));
+    width: 0%; z-index: 1000;
+    transition: width .1s linear;
+  }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 4rem;
+    background: rgba(11,22,40,.88);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(201,168,76,.12);
+    z-index: 100;
+    animation: fadeDown .6s ease both;
+  }
+  .nav-logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.3rem; font-weight: 600; letter-spacing: .12em;
+    color: var(--gold); text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a {
+    font-size: .78rem; font-weight: 500; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--ivory-dim);
+    text-decoration: none; transition: color .25s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex; align-items: center;
+    padding: 8rem 4rem 6rem;
+    position: relative; overflow: hidden;
+  }
+  .hero::after {
+    content: '';
+    position: absolute; right: -8vw; top: 50%;
+    transform: translateY(-50%);
+    width: 55vw; height: 55vw; border-radius: 50%;
+    background: radial-gradient(ellipse at center,
+      rgba(201,168,76,.07) 0%, rgba(58,124,165,.05) 40%, transparent 70%);
+    pointer-events: none;
+  }
+  .hero-grid {
+    display: grid; grid-template-columns: 1fr auto;
+    gap: 4rem; align-items: center;
+    max-width: 1200px; margin: 0 auto; width: 100%;
+  }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: .6rem;
+    font-size: .72rem; font-weight: 500; letter-spacing: .2em;
+    text-transform: uppercase; color: var(--gold);
+    border: 1px solid rgba(201,168,76,.3);
+    padding: .35rem 1rem; border-radius: 2rem; margin-bottom: 1.6rem;
+    animation: fadeUp .6s .1s ease both;
+  }
+  .hero-tag::before {
+    content: ''; width: 6px; height: 6px;
+    border-radius: 50%; background: var(--gold);
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.7)} }
+
+  h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 300; line-height: 1.08; color: var(--ivory);
+    animation: fadeUp .6s .2s ease both;
+  }
+  h1 em { font-style: italic; color: var(--gold); }
+
+  .hero-subtitle {
+    margin-top: 1.2rem; font-size: 1.05rem; font-weight: 300;
+    color: var(--ivory-dim); max-width: 560px;
+    animation: fadeUp .6s .3s ease both;
+  }
+  .hero-cta {
+    margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap;
+    animation: fadeUp .6s .4s ease both;
+  }
+  .btn {
+    display: inline-flex; align-items: center; gap: .5rem;
+    padding: .85rem 2rem; border-radius: .25rem;
+    font-size: .85rem; font-weight: 500; letter-spacing: .08em;
+    text-transform: uppercase; text-decoration: none;
+    cursor: pointer; border: none; transition: all .25s;
+  }
+  .btn-gold { background: var(--gold); color: var(--navy); }
+  .btn-gold:hover { background: var(--gold-lt); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,.25); }
+  .btn-outline { background: transparent; color: var(--ivory); border: 1px solid rgba(255,255,255,.2); }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+
+  .avatar-card { position: relative; animation: fadeUp .6s .5s ease both; }
+  .avatar-ring {
+    width: 220px; height: 220px; border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-dim), var(--accent));
+    padding: 3px; position: relative;
+  }
+  .avatar-inner {
+    width: 100%; height: 100%; border-radius: 50%;
+    background: var(--navy-mid);
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4.5rem; font-weight: 600; color: var(--gold);
+  }
+  .avatar-badge {
+    position: absolute; bottom: 8px; right: 8px;
+    background: var(--success); color: white;
+    font-size: .68rem; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase; padding: .3rem .7rem;
+    border-radius: 1rem; border: 2px solid var(--navy);
+  }
+
+  /* ── STATS ── */
+  .stats-strip {
+    background: var(--navy-mid);
+    border-top: 1px solid rgba(201,168,76,.1);
+    border-bottom: 1px solid rgba(201,168,76,.1);
+    padding: 2.5rem 4rem;
+  }
+  .stats-inner {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(4,1fr);
+    gap: 2rem; text-align: center;
+  }
+  .stat-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem; font-weight: 600;
+    color: var(--gold); line-height: 1; display: block;
+  }
+  .stat-label {
+    font-size: .75rem; font-weight: 500; letter-spacing: .15em;
+    text-transform: uppercase; color: var(--text-dim);
+    margin-top: .4rem; display: block;
+  }
+
+  /* ── SECTIONS ── */
+  section { padding: 6rem 4rem; position: relative; }
+  .section-inner { max-width: 1200px; margin: 0 auto; }
+
+  .section-label {
+    display: flex; align-items: center; gap: 1rem;
+    font-size: .72rem; font-weight: 600; letter-spacing: .22em;
+    text-transform: uppercase; color: var(--gold); margin-bottom: 1rem;
+  }
+  .section-label::after {
+    content: ''; flex: 1; height: 1px;
+    background: linear-gradient(90deg, rgba(201,168,76,.3), transparent);
+  }
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300; color: var(--ivory); margin-bottom: 3rem;
+  }
+
+  /* ── ABOUT ── */
+  .about-grid { display: grid; grid-template-columns: 3fr 2fr; gap: 5rem; align-items: start; }
+  .about-text p { font-size: 1.05rem; font-weight: 300; color: var(--text); margin-bottom: 1.4rem; line-height: 1.85; }
+  .about-text p strong { color: var(--ivory); font-weight: 500; }
+  .values-list { list-style: none; }
+  .values-list li {
+    display: flex; align-items: flex-start; gap: .9rem;
+    padding: 1rem 0; border-bottom: 1px solid rgba(255,255,255,.06);
+    font-size: .92rem; color: var(--text-dim);
+  }
+  .values-list li:last-child { border-bottom: none; }
+  .v-icon {
+    width: 28px; height: 28px; flex-shrink: 0; border-radius: 50%;
+    background: rgba(201,168,76,.12);
+    display: flex; align-items: center; justify-content: center;
+    font-size: .85rem; margin-top: 2px;
+  }
+  .v-title { font-weight: 500; color: var(--ivory); font-size: .88rem; }
+
+  /* ── SKILLS ── */
+  #skills { background: var(--navy-mid); }
+  .skills-clusters { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+  .skill-cluster {
+    background: var(--navy-soft);
+    border: 1px solid rgba(201,168,76,.1);
+    border-radius: .5rem; padding: 2rem;
+    transition: border-color .3s, transform .3s;
+  }
+  .skill-cluster:hover { border-color: rgba(201,168,76,.4); transform: translateY(-4px); }
+  .cluster-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem; color: var(--gold);
+    margin-bottom: 1.2rem; padding-bottom: .7rem;
+    border-bottom: 1px solid rgba(201,168,76,.2);
+  }
+  .skill-tags { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .tag {
+    font-size: .75rem; font-weight: 500; padding: .3rem .8rem;
+    border-radius: .2rem; background: rgba(255,255,255,.06);
+    color: var(--text-dim); letter-spacing: .04em;
+    transition: background .2s, color .2s;
+  }
+  .tag:hover { background: rgba(201,168,76,.15); color: var(--gold); }
+  .skill-bars { margin-top: 3rem; }
+  .skill-bar-item { margin-bottom: 1.4rem; }
+  .sb-header { display: flex; justify-content: space-between; margin-bottom: .4rem; }
+  .sb-name { font-size: .85rem; font-weight: 500; color: var(--ivory); }
+  .sb-pct { font-family: 'DM Mono', monospace; font-size: .75rem; color: var(--gold); }
+  .sb-track { height: 4px; background: rgba(255,255,255,.08); border-radius: 4px; overflow: hidden; }
+  .sb-fill {
+    height: 100%; border-radius: 4px;
+    background: linear-gradient(90deg, var(--gold-dim), var(--gold));
+    width: 0%; transition: width 1.2s cubic-bezier(.4,0,.2,1);
+  }
+
+  /* ── EXPERIENCE ── */
+  .timeline { position: relative; padding-left: 2.5rem; }
+  .timeline::before {
+    content: '';
+    position: absolute; left: 0; top: .6rem; bottom: 0;
+    width: 1px; background: linear-gradient(180deg, var(--gold-dim), transparent);
+  }
+  .exp-item { position: relative; margin-bottom: 3.5rem; }
+  .exp-dot {
+    position: absolute; left: -2.5rem;
+    width: 10px; height: 10px; top: .55rem;
+    border-radius: 50%; background: var(--gold);
+    border: 2px solid var(--navy);
+    box-shadow: 0 0 0 4px rgba(201,168,76,.15);
+  }
+  .exp-meta { display: flex; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: .6rem; }
+  .exp-date {
+    font-family: 'DM Mono', monospace; font-size: .72rem; color: var(--gold);
+    background: rgba(201,168,76,.1); padding: .2rem .7rem;
+    border-radius: 1rem; letter-spacing: .08em;
+  }
+  .exp-current {
+    font-size: .68rem; font-weight: 700; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--success);
+    background: rgba(45,158,107,.12); padding: .2rem .7rem; border-radius: 1rem;
+  }
+  .exp-location { font-size: .75rem; color: var(--text-dim); display: flex; align-items: center; gap: .3rem; }
+  .exp-title { font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; font-weight: 600; color: var(--ivory); margin-bottom: .2rem; }
+  .exp-company { font-size: .85rem; font-weight: 500; color: var(--accent); margin-bottom: 1rem; letter-spacing: .04em; }
+  .exp-achievements { list-style: none; }
+  .exp-achievements li {
+    display: flex; gap: .8rem; font-size: .9rem; color: var(--text-dim);
+    padding: .45rem 0; border-bottom: 1px solid rgba(255,255,255,.04);
+  }
+  .exp-achievements li:last-child { border-bottom: none; }
+  .exp-achievements li::before { content: '▸'; color: var(--gold); flex-shrink: 0; margin-top: .05rem; }
+  .highlight-num { color: var(--gold-lt); font-weight: 600; }
+
+  /* ── PROJECTS ── */
+  #projects { background: var(--navy-mid); }
+  .projects-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 2rem; }
+  .project-card {
+    background: var(--navy-soft); border: 1px solid rgba(201,168,76,.1);
+    border-radius: .5rem; padding: 2.5rem;
+    position: relative; overflow: hidden;
+    transition: border-color .3s, transform .3s;
+  }
+  .project-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0; height: 2px;
+    background: linear-gradient(90deg, var(--gold), var(--accent));
+    transform: scaleX(0); transform-origin: left; transition: transform .4s;
+  }
+  .project-card:hover::before { transform: scaleX(1); }
+  .project-card:hover { border-color: rgba(201,168,76,.35); transform: translateY(-4px); }
+  .project-num { font-family: 'DM Mono', monospace; font-size: .7rem; letter-spacing: .15em; color: var(--gold-dim); margin-bottom: 1rem; }
+  .project-title { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: var(--ivory); margin-bottom: .5rem; }
+  .project-sector { font-size: .72rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin-bottom: 1.2rem; }
+  .pcase { margin-bottom: .8rem; }
+  .pcase-label { font-size: .68rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: .25rem; }
+  .pcase-text { font-size: .88rem; color: var(--text-dim); line-height: 1.6; }
+  .outcome-pill {
+    display: inline-flex; align-items: center; gap: .5rem;
+    background: rgba(45,158,107,.15); border: 1px solid rgba(45,158,107,.3);
+    color: #5BC9A0; font-size: .78rem; font-weight: 500;
+    padding: .4rem 1rem; border-radius: 1rem; margin-top: .8rem;
+  }
+
+  /* ── EDUCATION ── */
+  .edu-grid { display: grid; grid-template-columns: repeat(2,1fr); gap: 2rem; }
+  .edu-card {
+    background: var(--navy-mid); border: 1px solid rgba(255,255,255,.07);
+    border-radius: .5rem; padding: 2rem;
+    display: flex; gap: 1.4rem; align-items: flex-start;
+    transition: border-color .3s;
+  }
+  .edu-card:hover { border-color: rgba(201,168,76,.25); }
+  .edu-icon {
+    width: 44px; height: 44px; flex-shrink: 0; border-radius: .35rem;
+    background: rgba(201,168,76,.12);
+    display: flex; align-items: center; justify-content: center; font-size: 1.3rem;
+  }
+  .edu-degree { font-family: 'Cormorant Garamond', serif; font-size: 1.15rem; color: var(--ivory); margin-bottom: .2rem; }
+  .edu-school { font-size: .85rem; font-weight: 500; color: var(--accent); margin-bottom: .2rem; }
+  .edu-year { font-family: 'DM Mono',monospace; font-size: .72rem; color: var(--text-dim); }
+  .edu-badge {
+    display: inline-block; margin-top: .5rem;
+    font-size: .65rem; font-weight: 700; letter-spacing: .12em;
+    text-transform: uppercase; padding: .2rem .6rem; border-radius: .2rem;
+    background: rgba(201,168,76,.15); color: var(--gold);
+  }
+  .certs-row { margin-top: 3rem; display: flex; flex-wrap: wrap; gap: 1rem; }
+  .cert-badge {
+    display: flex; align-items: center; gap: .8rem;
+    background: rgba(201,168,76,.08); border: 1px solid rgba(201,168,76,.2);
+    border-radius: .4rem; padding: .8rem 1.4rem; transition: background .2s;
+  }
+  .cert-badge:hover { background: rgba(201,168,76,.15); }
+  .cert-badge span:first-child { font-size: 1.1rem; }
+  .cert-name { font-size: .82rem; font-weight: 600; color: var(--ivory); }
+  .cert-body { font-size: .7rem; color: var(--text-dim); }
+  .cert-badge.in-progress { border-color: rgba(201,168,76,.5); background: rgba(201,168,76,.12); }
+  .cert-badge.in-progress .cert-name { color: var(--gold-lt); }
+
+  /* ── TOOLS ── */
+  #tools { background: var(--navy-mid); }
+  .tools-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 1.5rem; }
+  .tool-item {
+    text-align: center; padding: 1.8rem 1rem;
+    background: var(--navy-soft); border: 1px solid rgba(255,255,255,.06);
+    border-radius: .5rem; transition: border-color .3s, transform .25s;
+  }
+  .tool-item:hover { border-color: rgba(201,168,76,.3); transform: translateY(-3px); }
+  .tool-emoji { font-size: 2rem; display: block; margin-bottom: .6rem; }
+  .tool-name { font-size: .8rem; font-weight: 500; color: var(--ivory); margin-bottom: .2rem; }
+  .tool-cat { font-size: .68rem; color: var(--text-dim); letter-spacing: .08em; }
+
+  /* ── VALUES ── */
+  .values-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 2rem; }
+  .value-card {
+    background: var(--navy-mid); border-radius: .5rem; padding: 2.5rem;
+    border: 1px solid rgba(255,255,255,.06); text-align: center;
+    transition: border-color .3s;
+  }
+  .value-card:hover { border-color: rgba(201,168,76,.2); }
+  .value-icon { font-size: 2.2rem; display: block; margin-bottom: 1rem; }
+  .value-title { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; color: var(--gold); margin-bottom: .6rem; }
+  .value-text { font-size: .88rem; color: var(--text-dim); line-height: 1.7; }
+
+  /* ── CONTACT ── */
+  #contact { background: var(--navy-soft); border-top: 1px solid rgba(201,168,76,.12); }
+  .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+  .contact-cta h2 { margin-bottom: 1rem; }
+  .contact-cta p { font-size: 1rem; color: var(--text-dim); margin-bottom: 2rem; line-height: 1.7; }
+  .contact-info { display: flex; flex-direction: column; gap: 1.2rem; }
+  .contact-row {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 1.2rem 1.5rem; background: var(--navy);
+    border: 1px solid rgba(201,168,76,.1); border-radius: .4rem;
+    text-decoration: none; transition: border-color .3s, transform .25s;
+  }
+  .contact-row:hover { border-color: var(--gold); transform: translateX(4px); }
+  .contact-icon {
+    width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%;
+    background: rgba(201,168,76,.12);
+    display: flex; align-items: center; justify-content: center; font-size: 1.1rem;
+  }
+  .contact-detail-label { font-size: .68rem; letter-spacing: .14em; text-transform: uppercase; color: var(--text-dim); margin-bottom: .1rem; }
+  .contact-detail-val { font-size: .9rem; font-weight: 500; color: var(--ivory); }
+
+  footer {
+    background: var(--navy);
+    border-top: 1px solid rgba(255,255,255,.05);
+    padding: 2rem 4rem;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold); }
+  .footer-copy { font-size: .75rem; color: var(--text-dim); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp { from{opacity:0;transform:translateY(24px)} to{opacity:1;transform:translateY(0)} }
+  @keyframes fadeDown { from{opacity:0;transform:translateY(-16px)} to{opacity:1;transform:translateY(0)} }
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  @media (max-width: 900px) {
+    nav { padding: 1rem 2rem; }
+    .nav-links { display: none; }
+    .hero { padding: 7rem 2rem 4rem; }
+    .hero-grid { grid-template-columns: 1fr; }
+    .avatar-card { display: none; }
+    section { padding: 4rem 2rem; }
+    .stats-inner, .skills-clusters, .projects-grid,
+    .edu-grid, .tools-grid, .values-cards,
+    .contact-grid, .about-grid { grid-template-columns: 1fr; }
+    footer { padding: 1.5rem 2rem; flex-direction: column; text-align: center; }
+  }
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">Y.A.O</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-tag">Senior Internal Auditor · Nairobi, Kenya</div>
+      <h1>Yvonne Akinyi<br/><em>Odhiambo</em></h1>
+      <p class="hero-subtitle">
+        Senior audit professional driving risk-based assurance across five African markets — 
+        delivering KES 10M+ in recoveries, transforming GRC adoption, and building 
+        high-performing audit teams at M-KOPA Ltd.
+      </p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-gold">↓ Get in Touch</a>
+        <a href="#experience" class="btn btn-outline">View Experience</a>
+      </div>
+    </div>
+    <div class="avatar-card">
+      <div class="avatar-ring">
+        <div class="avatar-inner">YAO</div>
+      </div>
+      <div class="avatar-badge">✓ Open to Roles</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip reveal">
+  <div class="stats-inner">
+    <div>
+      <span class="stat-num">4+</span>
+      <span class="stat-label">Years of Experience</span>
+    </div>
+    <div>
+      <span class="stat-num">60+</span>
+      <span class="stat-label">Audits Completed</span>
+    </div>
+    <div>
+      <span class="stat-num">5</span>
+      <span class="stat-label">African Markets Covered</span>
+    </div>
+    <div>
+      <span class="stat-num">KES 10M+</span>
+      <span class="stat-label">Recoveries Driven</span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-label">01 — Professional Summary</div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          <strong>Yvonne Akinyi Odhiambo</strong> is a Senior Internal Auditor with 
+          <strong>4+ years of progressive experience</strong> leading risk-based audit 
+          programmes across Kenya, Uganda, Ghana, Nigeria, and South Africa. Currently 
+          serving as <strong>Senior Lead Internal Auditor at M-KOPA Ltd</strong>, she 
+          brings a sharp analytical lens and a solutions-first mindset to every engagement.
+        </p>
+        <p>
+          Yvonne is skilled across the <strong>end-to-end audit lifecycle</strong> — from 
+          risk assessment, planning and fieldwork, to root cause analysis, management 
+          reporting, and remediation tracking. She has a proven record of uncovering 
+          irregularities and translating complex findings into <strong>actionable, 
+          board-ready insights</strong> that drive real organisational change.
+        </p>
+        <p>
+          Beyond technical rigour, Yvonne is a <strong>people leader and capability 
+          builder</strong> — having recruited, mentored, and developed audit teams, 
+          trained 200+ employees on GRC platforms, and championed process improvements 
+          that reduced audit completion times by 30%. She combines deep expertise in 
+          financial and operational controls with fluency in <strong>SureCloud GRC</strong> 
+          and data analytics to deliver audit quality that is both efficient and impactful.
+        </p>
+      </div>
+      <div class="reveal">
+        <ul class="values-list">
+          <li>
+            <div class="v-icon">🌍</div>
+            <div><div class="v-title">Pan-African Reach</div>Audit experience spanning 5 markets across East & West Africa</div>
+          </li>
+          <li>
+            <div class="v-icon">🎯</div>
+            <div><div class="v-title">Results-Oriented</div>KES 10M+ in recoveries; measurable improvements in every role</div>
+          </li>
+          <li>
+            <div class="v-icon">🛠️</div>
+            <div><div class="v-title">GRC Technology Leader</div>Spearheaded SureCloud implementation across all markets</div>
+          </li>
+          <li>
+            <div class="v-icon">🤝</div>
+            <div><div class="v-title">Team Builder</div>Recruits, trains, and mentors high-performing audit professionals</div>
+          </li>
+          <li>
+            <div class="v-icon">📊</div>
+            <div><div class="v-title">Data-Driven</div>Applies advanced analytics to surface anomalies and control gaps</div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-label">02 — Core Skills & Competencies</div>
+    <h2>What I <em>Bring</em> to Every Engagement</h2>
+    <div class="skills-clusters reveal">
+      <div class="skill-cluster">
+        <div class="cluster-title">🔍 Audit & Risk</div>
+        <div class="skill-tags">
+          <span class="tag">Risk-Based Auditing</span>
+          <span class="tag">Internal Controls Assessment</span>
+          <span class="tag">Compliance Monitoring</span>
+          <span class="tag">Root Cause Analysis</span>
+          <span class="tag">Audit Programme Management</span>
+          <span class="tag">Control Environment Evaluation</span>
+          <span class="tag">Risk Assessment</span>
+          <span class="tag">Risk Appetite</span>
+        </div>
+      </div>
+      <div class="skill-cluster">
+        <div class="cluster-title">💻 Technology & Analytics</div>
+        <div class="skill-tags">
+          <span class="tag">SureCloud GRC</span>
+          <span class="tag">Microsoft Excel (Advanced)</span>
+          <span class="tag">Google Sheets</span>
+          <span class="tag">Data Analysis</span>
+          <span class="tag">Data Visualisation</span>
+          <span class="tag">PowerPoint</span>
+          <span class="tag">Microsoft Word</span>
+        </div>
+      </div>
+      <div class="skill-cluster">
+        <div class="cluster-title">🏛️ Leadership & Governance</div>
+        <div class="skill-tags">
+          <span class="tag">Stakeholder Management</span>
+          <span class="tag">Board & Senior Reporting</span>
+          <span class="tag">Team Leadership</span>
+          <span class="tag">Mentoring & Coaching</span>
+          <span class="tag">Audit Staff Training</span>
+          <span class="tag">Cross-functional Collaboration</span>
+          <span class="tag">Process Improvement</span>
+          <span class="tag">Multi-Market Delivery</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="skill-bars reveal" style="margin-top:3rem; max-width:600px;">
+      <div class="section-label" style="margin-bottom:1.5rem;">Proficiency Highlights</div>
+      <div class="skill-bar-item">
+        <div class="sb-header"><span class="sb-name">Risk-Based Audit Methodology</span><span class="sb-pct">95%</span></div>
+        <div class="sb-track"><div class="sb-fill" data-width="95"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="sb-header"><span class="sb-name">SureCloud GRC Platform</span><span class="sb-pct">92%</span></div>
+        <div class="sb-track"><div class="sb-fill" data-width="92"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="sb-header"><span class="sb-name">Data Analysis & Visualisation</span><span class="sb-pct">85%</span></div>
+        <div class="sb-track"><div class="sb-fill" data-width="85"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="sb-header"><span class="sb-name">Audit Report Writing</span><span class="sb-pct">93%</span></div>
+        <div class="sb-track"><div class="sb-fill" data-width="93"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="sb-header"><span class="sb-name">Team Leadership & Mentoring</span><span class="sb-pct">88%</span></div>
+        <div class="sb-track"><div class="sb-fill" data-width="88"></div></div>
+      </div>
+      <div class="skill-bar-item">
+        <div class="sb-header"><span class="sb-name">Stakeholder & Board Reporting</span><span class="sb-pct">90%</span></div>
+        <div class="sb-track"><div class="sb-fill" data-width="90"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-label">03 — Professional Experience</div>
+    <h2>Career <em>Timeline</em></h2>
+    <div class="timeline">
+
+      <!-- M-KOPA Senior -->
+      <div class="exp-item reveal">
+        <div class="exp-dot"></div>
+        <div class="exp-meta">
+          <span class="exp-date">Sep 2021 – Present</span>
+          <span class="exp-current">● Current Role</span>
+          <span class="exp-location">📍 Nairobi, Kenya</span>
+        </div>
+        <div class="exp-title">Senior Lead Internal Auditor</div>
+        <div class="exp-company">M-KOPA Ltd · FinTech / Consumer Finance (Pan-African)</div>
+        <ul class="exp-achievements">
+          <li>Designed and executed a risk-based internal audit programme across <span class="highlight-num">five African markets</span> (Kenya, Uganda, Ghana, Nigeria &amp; South Africa), consistently delivering <span class="highlight-num">15+ audits annually</span> with actionable insights to senior management and the Board.</li>
+          <li>Investigated irregularities within customer care operations through in-depth process analysis and root cause assessment, leading to corrective actions and cost recoveries of over <span class="highlight-num">KES 10 million</span>.</li>
+          <li>Spearheaded the migration of audit findings and risk tracking to the <span class="highlight-num">SureCloud GRC platform</span>, achieving a <span class="highlight-num">40% improvement</span> in data management efficiency and accuracy across all markets.</li>
+          <li>Designed and facilitated SureCloud training for <span class="highlight-num">200+ employees</span> across multiple markets, reducing documentation errors and discrepancies by <span class="highlight-num">75%</span>.</li>
+          <li>Monitored ongoing compliance with regulatory requirements and internal controls; identified control gaps, implemented corrective actions, and tracked remediation to closure across all five markets.</li>
+          <li>Collaborated with the Head of Internal Audit to develop a revised <strong>audit report documentation framework</strong>, strengthening the clarity and consistency of findings communication to senior stakeholders.</li>
+          <li>Led, mentored, and developed a team of <span class="highlight-num">three auditors</span>; recruited and onboarded two new team members who exceeded performance targets by <span class="highlight-num">15%</span> within their first quarter.</li>
+          <li>Coached audit staff on risk-based methodologies and professional standards, improving overall team efficiency by <span class="highlight-num">10%</span> and reducing audit completion time by <span class="highlight-num">30%</span> across all markets.</li>
+        </ul>
+      </div>
+
+      <!-- M-KOPA Auditor -->
+      <div class="exp-item reveal">
+        <div class="exp-dot"></div>
+        <div class="exp-meta">
+          <span class="exp-date">Aug 2020 – Aug 2021</span>
+          <span class="exp-location">📍 Nairobi, Kenya</span>
+        </div>
+        <div class="exp-title">Internal Auditor</div>
+        <div class="exp-company">M-KOPA Ltd · FinTech / Consumer Finance</div>
+        <ul class="exp-achievements">
+          <li>Executed risk-based audit plans across financial and operational processes; prepared audit finding memoranda and working papers, maintaining <span class="highlight-num">100% accuracy</span> and completeness in documentation.</li>
+          <li>Applied data analysis techniques to scrutinise financial and operational datasets, uncovering trends, anomalies, and control weaknesses that informed strategic recommendations to management.</li>
+          <li>Identified internal control gaps and process inefficiencies through periodic audit reviews, delivering recommendations that contributed to a <span class="highlight-num">30% reduction</span> in potential fraud instances.</li>
+          <li>Collaborated with cross-functional teams to design and implement risk mitigation strategies, achieving a <span class="highlight-num">20% reduction</span> in identified risk factors over a two-year period.</li>
+          <li>Reviewed audit working papers and finding memoranda to ensure compliance with internal audit standards prior to final reporting.</li>
+        </ul>
+      </div>
+
+      <!-- Glacier -->
+      <div class="exp-item reveal">
+        <div class="exp-dot"></div>
+        <div class="exp-meta">
+          <span class="exp-date">Nov 2018 – Mar 2020</span>
+          <span class="exp-location">📍 Nairobi, Kenya</span>
+        </div>
+        <div class="exp-title">Customer Care Executive &amp; Marketing Assistant</div>
+        <div class="exp-company">Glacier Products Ltd · FMCG / Consumer Goods</div>
+        <ul class="exp-achievements">
+          <li>Managed end-to-end customer order processing including payment verification, invoicing, and issue resolution, maintaining consistently high customer satisfaction standards.</li>
+          <li>Resolved escalated customer complaints through structured problem-solving and communication, contributing to an <span class="highlight-num">80% reduction</span> in escalation rates.</li>
+          <li>Supported the onboarding and training of a newly formed customer care team, equipping staff with skills to deliver consistent service standards.</li>
+        </ul>
+      </div>
+
+      <!-- KURA -->
+      <div class="exp-item reveal">
+        <div class="exp-dot"></div>
+        <div class="exp-meta">
+          <span class="exp-date">Sep 2017 – Mar 2018</span>
+          <span class="exp-location">📍 Nairobi, Kenya</span>
+        </div>
+        <div class="exp-title">Part-Time Research Assistant &amp; Surveyor</div>
+        <div class="exp-company">Kenya Urban Roads Authority (KURA) · Public Sector</div>
+        <ul class="exp-achievements">
+          <li>Collected, analysed, and synthesised data from surveys, interviews, and focus groups to produce research reports, improving data accuracy by <span class="highlight-num">15%</span>.</li>
+          <li>Maintained a <span class="highlight-num">100% data entry completion rate</span> across all research datasets, ensuring data integrity and accessibility for the research team.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-inner">
+    <div class="section-label">04 — Key Projects & Case Studies</div>
+    <h2>Audit <em>Impact</em> in Action</h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT // 001</div>
+        <div class="project-title">Customer Care Irregularities Investigation</div>
+        <div class="project-sector">M-KOPA Ltd · FinTech / Operations</div>
+        <div class="pcase">
+          <div class="pcase-label">Challenge</div>
+          <div class="pcase-text">Anomalous patterns were detected within customer care operations, suggesting potential financial irregularities with unclear origin and scope across the organisation's multi-market footprint.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Actions Taken</div>
+          <div class="pcase-text">Led an in-depth process analysis and root cause assessment of customer care workflows, applying data interrogation techniques to identify transaction-level irregularities and trace them to specific control failure points.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Outcome</div>
+          <div class="pcase-text">Corrective actions implemented and cost recoveries of over KES 10 million achieved. Root cause findings used to redesign control procedures and prevent recurrence.</div>
+        </div>
+        <div class="outcome-pill">✓ KES 10M+ Recovered</div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT // 002</div>
+        <div class="project-title">SureCloud GRC Platform Migration</div>
+        <div class="project-sector">M-KOPA Ltd · Technology / Audit Operations</div>
+        <div class="pcase">
+          <div class="pcase-label">Challenge</div>
+          <div class="pcase-text">Audit findings and risk tracking were managed across fragmented, manual systems — leading to inconsistencies, delayed reporting, and reduced visibility for senior management across five markets.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Actions Taken</div>
+          <div class="pcase-text">Spearheaded the full migration of audit findings and risk tracking to the SureCloud GRC platform. Managed the implementation end-to-end across all markets, including configuration, testing, and rollout.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Outcome</div>
+          <div class="pcase-text">Achieved a 40% improvement in data management efficiency and accuracy. Real-time risk visibility enabled faster, more informed decisions by the Head of Internal Audit and the Board.</div>
+        </div>
+        <div class="outcome-pill">✓ 40% Efficiency Improvement</div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT // 003</div>
+        <div class="project-title">Pan-African GRC Training Programme</div>
+        <div class="project-sector">M-KOPA Ltd · Training &amp; Capability Building</div>
+        <div class="pcase">
+          <div class="pcase-label">Challenge</div>
+          <div class="pcase-text">Post-SureCloud migration, employees across five markets lacked the knowledge to document audit findings and control evidence accurately, creating data quality and completeness risks in the new system.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Actions Taken</div>
+          <div class="pcase-text">Designed and facilitated a structured SureCloud GRC training programme for over 200 employees across Kenya, Uganda, Ghana, Nigeria, and South Africa — tailored to different user roles and market contexts.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Outcome</div>
+          <div class="pcase-text">Documentation errors and discrepancies reduced by 75% post-training. System adoption rates increased significantly, unlocking the full value of the GRC platform investment.</div>
+        </div>
+        <div class="outcome-pill">✓ 75% Error Reduction · 200+ Trained</div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-num">PROJECT // 004</div>
+        <div class="project-title">Fraud Risk Reduction &amp; Controls Review</div>
+        <div class="project-sector">M-KOPA Ltd · Financial Controls / Compliance</div>
+        <div class="pcase">
+          <div class="pcase-label">Challenge</div>
+          <div class="pcase-text">Periodic audits revealed recurring internal control gaps and process inefficiencies across financial and operational processes, with elevated exposure to potential fraud incidents.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Actions Taken</div>
+          <div class="pcase-text">Executed targeted risk-based audits using advanced data analysis to identify anomalies. Collaborated with cross-functional teams to co-design and implement risk mitigation strategies with clear ownership and timelines.</div>
+        </div>
+        <div class="pcase">
+          <div class="pcase-label">Outcome</div>
+          <div class="pcase-text">Recommendations delivered a 30% reduction in potential fraud instances. Risk mitigation strategies achieved a 20% reduction in identified risk factors over a two-year period.</div>
+        </div>
+        <div class="outcome-pill">✓ 30% Fraud Risk Reduction</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-label">05 — Education & Certifications</div>
+    <h2>Academic <em>Foundation</em></h2>
+    <div class="edu-grid reveal">
+      <div class="edu-card">
+        <div class="edu-icon">🎓</div>
+        <div>
+          <div class="edu-degree">Master of Business Administration</div>
+          <div class="edu-school">Mount Kenya University, Nairobi</div>
+          <div class="edu-year">Expected: 2026</div>
+          <div class="edu-badge">⏳ In Progress</div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon">📚</div>
+        <div>
+          <div class="edu-degree">BSc — Business Information Technology</div>
+          <div class="edu-school">Jomo Kenyatta University of Agriculture &amp; Technology</div>
+          <div class="edu-year">Graduated: July 2018</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:2.5rem;" class="reveal">
+      <div class="section-label" style="margin-bottom:1.2rem;">Certifications — Recommended Next Steps</div>
+      <p style="font-size:.9rem;color:var(--text-dim);margin-bottom:1.5rem;max-width:700px;">
+        The following certifications are strongly aligned with Yvonne's current experience level and target roles. 
+        Pursuing even Part I of the CIA or registering for the CFE would significantly strengthen her professional profile.
+      </p>
+    </div>
+
+    <div class="certs-row reveal">
+      <div class="cert-badge in-progress">
+        <span>🎯</span>
+        <div>
+          <div class="cert-name">CIA — Certified Internal Auditor</div>
+          <div class="cert-body">IIA Global · Strongly Recommended</div>
+        </div>
+      </div>
+      <div class="cert-badge in-progress">
+        <span>🎯</span>
+        <div>
+          <div class="cert-name">CFE — Certified Fraud Examiner</div>
+          <div class="cert-body">ACFE · Highly Relevant</div>
+        </div>
+      </div>
+      <div class="cert-badge in-progress">
+        <span>🎯</span>
+        <div>
+          <div class="cert-name">CISA — Certified Info. Systems Auditor</div>
+          <div class="cert-body">ISACA · Aligns with GRC expertise</div>
+        </div>
+      </div>
+      <div class="cert-badge in-progress">
+        <span>🎯</span>
+        <div>
+          <div class="cert-name">ACCA — Chartered Certified Accountant</div>
+          <div class="cert-body">ACCA Global · Optional pathway</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools">
+  <div class="section-inner">
+    <div class="section-label">06 — Tools & Technologies</div>
+    <h2>My <em>Toolkit</em></h2>
+    <div class="tools-grid reveal">
+      <div class="tool-item">
+        <span class="tool-emoji">🛡️</span>
+        <div class="tool-name">SureCloud GRC</div>
+        <div class="tool-cat">GRC Platform</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">📊</span>
+        <div class="tool-name">Microsoft Excel</div>
+        <div class="tool-cat">Advanced Analytics</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">📋</span>
+        <div class="tool-name">Google Sheets</div>
+        <div class="tool-cat">Data Management</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">📈</span>
+        <div class="tool-name">Data Visualisation</div>
+        <div class="tool-cat">Charts & Reporting</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">📑</span>
+        <div class="tool-name">Microsoft PowerPoint</div>
+        <div class="tool-cat">Board Reporting</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">📝</span>
+        <div class="tool-name">Microsoft Word</div>
+        <div class="tool-cat">Audit Documentation</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">🔎</span>
+        <div class="tool-name">Data Analysis</div>
+        <div class="tool-cat">Anomaly Detection</div>
+      </div>
+      <div class="tool-item">
+        <span class="tool-emoji">🌍</span>
+        <div class="tool-name">Multi-Market Platforms</div>
+        <div class="tool-cat">5 African Countries</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section id="values">
+  <div class="section-inner">
+    <div class="section-label">07 — Professional Values & Approach</div>
+    <h2>How I <em>Work</em></h2>
+    <div class="values-cards">
+      <div class="value-card reveal">
+        <span class="value-icon">🔬</span>
+        <div class="value-title">Root Cause Focus</div>
+        <p class="value-text">I don't stop at identifying what went wrong — I dig until I understand why. Root cause analysis is at the heart of every engagement, ensuring that my recommendations address systemic issues, not surface symptoms.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">🌍</span>
+        <div class="value-title">Multi-Market Agility</div>
+        <p class="value-text">Having delivered audits across five African markets, I bring cultural fluency, regulatory awareness, and operational adaptability to every engagement — understanding that context shapes risk.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">🤝</span>
+        <div class="value-title">Collaborative Spirit</div>
+        <p class="value-text">Audit is most powerful when it is a partnership. I work closely with operational teams, cross-functional colleagues, and senior stakeholders to ensure findings lead to genuinely effective, sustainable improvements.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">📡</span>
+        <div class="value-title">Technology-Forward</div>
+        <p class="value-text">I actively leverage GRC tools and data analytics to enhance the depth, speed, and accuracy of my audit work. I don't just use technology — I build capacity in others to use it well.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">🌱</span>
+        <div class="value-title">People Development</div>
+        <p class="value-text">Building capability is as important as delivering findings. I invest in coaching and mentoring audit professionals, creating teams that perform beyond expectations and grow their own expertise.</p>
+      </div>
+      <div class="value-card reveal">
+        <span class="value-icon">💬</span>
+        <div class="value-title">Clear, Impactful Communication</div>
+        <p class="value-text">Complex audit findings must translate into clear, prioritised action. I tailor every report and presentation to the audience — from field teams to the Board — ensuring insights are understood and acted upon.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="section-label">08 — Contact & Availability</div>
+    <div class="contact-grid">
+      <div class="contact-cta reveal">
+        <h2>Let's <em>Connect</em></h2>
+        <p>
+          Whether you are looking for a senior audit professional to lead your internal 
+          audit function, conduct a specialist review across African markets, or provide 
+          advisory support on GRC implementation and risk governance — I'd welcome the 
+          conversation.
+        </p>
+        <a href="mailto:ivannahbelinda@gmail.com" class="btn btn-gold">✉ Send an Email</a>
+      </div>
+      <div class="contact-info reveal">
+        <a class="contact-row" href="mailto:ivannahbelinda@gmail.com">
+          <div class="contact-icon">✉️</div>
+          <div>
+            <div class="contact-detail-label">Email</div>
+            <div class="contact-detail-val">ivannahbelinda@gmail.com</div>
+          </div>
+        </a>
+        <a class="contact-row" href="tel:+254705483211">
+          <div class="contact-icon">📞</div>
+          <div>
+            <div class="contact-detail-label">Phone / WhatsApp</div>
+            <div class="contact-detail-val">+254 705 483 211</div>
+          </div>
+        </a>
+        <a class="contact-row" href="https://linkedin.com/in/yvonnebelinda" target="_blank">
+          <div class="contact-icon">🔗</div>
+          <div>
+            <div class="contact-detail-label">LinkedIn</div>
+            <div class="contact-detail-val">linkedin.com/in/yvonnebelinda</div>
+          </div>
+        </a>
+        <div class="contact-row">
+          <div class="contact-icon">📍</div>
+          <div>
+            <div class="contact-detail-label">Location</div>
+            <div class="contact-detail-val">Nairobi, Kenya · Open to Pan-African Roles</div>
+          </div>
+        </div>
+        <div class="contact-row">
+          <div class="contact-icon">🏢</div>
+          <div>
+            <div class="contact-detail-label">Current Employer</div>
+            <div class="contact-detail-val">M-KOPA Ltd · Senior Lead Internal Auditor</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Yvonne Akinyi Odhiambo — Senior Internal Auditor</div>
+  <div class="footer-copy">Nairobi, Kenya · M-KOPA Ltd · MBA (In Progress) · BSc BIT · 2025</div>
+</footer>
+
+<script>
+  // Progress bar
+  const bar = document.getElementById('progress');
+  window.addEventListener('scroll', () => {
+    const total = document.body.scrollHeight - innerHeight;
+    bar.style.width = (scrollY / total * 100) + '%';
+  });
+
+  // Reveal on scroll
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        obs.unobserve(e.target);
+      }
+    });
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+
+  // Skill bar animation
+  const barObs = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.querySelectorAll('.sb-fill').forEach(fill => {
+          fill.style.width = fill.dataset.width + '%';
+        });
+        barObs.unobserve(e.target);
+      }
+    });
+  }, { threshold: .3 });
+  document.querySelectorAll('.skill-bars').forEach(el => barObs.observe(el));
+
+  // Active nav
+  const sections = document.querySelectorAll('section[id]');
+  const navLinks = document.querySelectorAll('.nav-links a');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (scrollY >= s.offsetTop - 120) current = s.id; });
+    navLinks.forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--gold)' : '';
+    });
+  });
+</script>
+</body>
+</html>
